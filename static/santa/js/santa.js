@@ -1,5 +1,5 @@
 function santa (seed) {
-  let peeps = ['Tyler', 'Elis', 'Allie', 'Caro', 'Kyle', 'Mama', 'Ddogg' ];
+  let peeps = ['Tyler', 'Elis', 'Allie', 'Sara', 'Amanda', 'Kyle', 'Mama', 'Ddogg'];
 
 
   function randomNumber (range) {
